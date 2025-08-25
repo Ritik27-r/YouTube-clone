@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube.com/Clone</title>
+    <style>
+        * {
+            margin: 0px;
+            padding: 0px;
+        }
+
+        .video-preview {
+            width: 100%;
+            display: inline-block;
+            vertical-align: top;
+            margin-right: 25px;
+        }
+
+        p {
+            font-family: "Roboto", "Arial";
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+
+        .Thumbnail {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .Thumbnail-row {
+            margin-bottom: 12px;
+        }
+
+        .video-title {
+            display: inline-block;
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+
+        .video-info-grid {
+            display: grid;
+            grid-template-columns: 50px 1fr;
+        }
+
+        .profile {
+            width: 40px;
+            border-radius: 50%;
+        }
+
+        .video-author,
+        .video-stats {
+            font-size: 12px;
+            color: rgb(96, 96, 96);
+            margin-bottom: 4px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            column-gap: 12px;
+            row-gap: 12px;
+        }
+
+        .header {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            height: 56px;
+        }
+
+        .left-section {
+            width: 150px;
+            display: flex;
+            align-items: center;
+        }
+
+        .middle-section {
+            flex: 1;
+            margin-left: 70px;
+            margin-right: 30px;
+            max-width: 500px;
+            display: flex;
+            align-items: center;
+        }
+
+        .right-section {
+            width: 180px;
+            display: flex;
+            margin-right: 20px;
+            align-items: center;
+            justify-content: space-between;
+            flex-shrink: 0;
+        }
+
+        .hamburger-menu {
+            height: 25px;
+            margin-left: 24px;
+            margin-right: 24px;
+        }
+
+        .youtube-logo {
+            height: 20px;
+        }
+        .search-button{
+            height: 35px;
+            width: 60px;
+            border: 1px solid rgb(192, 192, 192);
+            align-items: center;
+        }
+        .voice-search-button{
+            height: 36px;
+            width: 40px;
+            background-color: rgb(229, 229, 229);
+            border: none;
+            border-radius: 50%;
+            margin-left: 10px;
+        }
+        .search-bar{
+            flex: 1;
+            height: 34px;
+            padding-left: 10px;
+            font-size: 16px;
+            border: 1px solid rgb(192, 192, 192);
+            box-shadow: inset 1px 2px 5px rgba(0, 0, 0, 0.05);
+            border-right: none;
+            width: 0;
+        }
+        .search-bar::placeholder{
+            font-family: Roboto, Arial;
+            font-size: 16px;
+        }
+        .search-icon{
+            height: 25px;
+            margin-top: 4px;
+        }
+        .voice-search-icon{
+            align-items: center;
+            height: 30px;
+            margin-bottom: -4px;
+        }
+        .upload, .youtube-apps, .notifications, .my-channel{
+            height: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="header">
+        <div class="left-section">
+            <img src="Icon/hamburger-menu.svg" alt="" class="hamburger-menu">
+            <img src="Icon/youtube-logo.svg" alt="" class="youtube-logo">
+        </div>
+        <div class="middle-section">
+            <input type="text" placeholder="Search..." class="search-bar">
+            <button class="search-button">
+                <img src="Icon/search.svg" alt="" class="search-icon">
+            </button>
+            <button class="voice-search-button">
+                <img src="Icon/voice-search-icon.svg" alt="" class="voice-search-icon">
+            </button>
+        </div>
+        <div class="right-section">
+            <img src="Icon/upload.svg" alt="" class="upload">
+            <img src="Icon/youtube-apps.svg" alt="" class="youtube-apps">
+            <img src="Icon/notifications.svg" alt="" class="notifications">
+            <img src="Icon/my-channel.jpeg" alt="" class="my-channel">
+        </div>
+    </div>
+
+    <div class="video-grid">
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-1.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-1.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Talking Tech and AI with Google CEO Sundar Pichai</p>
+                    <p class="video-author">Marques Brownlee</p>
+                    <p class="video-stats">3.4M views &#183; 6months ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-2.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-2.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Try Not To Laugh Challenge #9</p>
+                    <p class="video-author">Markplier</p>
+                    <p class="video-stats">19M views &#183; 4years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-3.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-3.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Crazy Tik Toks Taken Moments Before DISASTER</p>
+                    <p class="video-author">SSSniperWolf</p>
+                    <p class="video-stats">12M views &#183; 1years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-4.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-4.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">The Simplest Math Problem No One Can Solve - Collatz Conjecture</p>
+                    <p class="video-author">Veritasium</p>
+                    <p class="video-stats">18M views &#183; 4months ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-5.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-5.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Kadane's Algorithm to Maximize Sum Subarray Problem</p>
+                    <p class="video-author">CS Dojo</p>
+                    <p class="video-stats">519K views &#183; 5years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-6.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-6.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Anything You Can Fit In The Circle I'll Par For</p>
+                    <p class="video-author">MrBeast</p>
+                    <p class="video-stats">141M views &#183; 1years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-7.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-7.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Why Planes Don't Fly Over Tibet</p>
+                    <p class="video-author">RealLifeLore</p>
+                    <p class="video-stats">6.6M views &#183; 1 year ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-8.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-8.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Inside The World's Biggest Passenger Plane</p>
+                    <p class="video-author">Tech Vision</p>
+                    <p class="video-stats">3.7M views &#183; 10 months ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-9.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-9.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">The Secret to Super Human Strength</p>
+                    <p class="video-author">ThenX</p>
+                    <p class="video-stats">20M views &#183; 3years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-10.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-10.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">How The World's Largest Cruise Ship Makes 30,000 Meals Every Day</p>
+                    <p class="video-author">Business Insider</p>
+                    <p class="video-stats">14M views &#183; 5 years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-11.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-11.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">Dubai's Crazy Underwater Train and Other Things #Only in Dubai</p>
+                    <p class="video-author">Destination Tips</p>
+                    <p class="video-stats">3M views &#183; 1years ago</p>
+                </div>
+            </div>
+        </div>
+        <div class="video-preview">
+            <div class="Thumbnail-row">
+                <img src="Thumbnail/thumbnail-12.png" alt="" class="Thumbnail">
+            </div>
+            <div class="video-info-grid">
+                <div class="channel-pic">
+                    <img src="Channel-Icon/channel-12.jpeg" alt="" class="profile">
+                </div>
+                <div class="video-info">
+                    <p class="video-title">What would happen if you drink water? - Mia Nacamulli</p>
+                    <p class="video-author">TED-Ed</p>
+                    <p class="video-stats">12M views &#183; 5 years ago</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
